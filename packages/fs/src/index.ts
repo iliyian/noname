@@ -26,6 +26,7 @@ const failedJson = <T = any>(code: number, message?: string): JsonResult<T> => (
 
 export const defaultConfig = {
 	server: false,
+	host: "127.0.0.1",
 	port: 8089,
 	debug: false,
 	dirname: cwd(),
@@ -216,7 +217,7 @@ export default function createApp(config: Partial<typeof defaultConfig> = {}) {
 	// } else {
 	// 	app.listen(config.port, callback);
 	// }
-	app.listen({ port: cfg.port }, callback);
+	app.listen({ host: cfg.host, port: cfg.port }, callback);
 
 	return app;
 }

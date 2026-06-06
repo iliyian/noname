@@ -6,7 +6,7 @@
         "dev": "tsx scripts/dev.ts",
         "build": "tsx scripts/build.ts",
         "init:extension": "tsx scripts/initExtension.ts",
-        "serve": "pnpm -F @noname/fs dev --dirname=../../dist",
+        "serve": "pnpm -F @noname/fs dev --host=127.0.0.1 --port=4400 --dirname=../../dist",
         "start": "pnpm build && pnpm serve",
         "generateTestPack": "pnpm build && tsx scripts/generateTestPack.ts",
         "lint": "pnpm -r lint"

@@ -94,7 +94,7 @@ function createMainWindow() {
 		},
 	});
 	if (import.meta.env.DEV) {
-		win.loadURL(`http://localhost:8080`);
+		win.loadURL(`http://localhost:4400`);
 	} else {
 		win.loadURL(`http://localhost:8089/index.html`);
 	}
